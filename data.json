@@ -13684,5 +13684,14 @@
     "tags": [
       "read"
     ]
+  },
+  {
+    "month": "202612",
+    "title": "我尝试用FPGA重新造了一整台红白机",
+    "url": "https://coderemixer.com/2026/11/29/rewrite-nes-on-a-chip",
+    "timestamp": 1796139053,
+    "tags": [
+      "read"
+    ]
   }
 ]

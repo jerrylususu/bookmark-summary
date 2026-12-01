@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-01) [我尝试用FPGA重新造了一整台红白机](202612/2026-12-01-%E6%88%91%E5%B0%9D%E8%AF%95%E7%94%A8fpga%E9%87%8D%E6%96%B0%E9%80%A0%E4%BA%86%E4%B8%80%E6%95%B4%E5%8F%B0%E7%BA%A2%E7%99%BD%E6%9C%BA.md)
+  - 作者用 Chisel 在 FPGA 上追求 1:1 实现 NES，AI 助力通过测试却综合爆资源；重构化解 Block RAM、APU、PPU 瓶颈，并尝试 Verilator 软件模拟。最终反思：AI 擅长纯逻辑，但硬件设计须迁就原语，软硬件路径终会分道扬镳。
+  - Tags: #read
+
 - (2026-11-27) [The Math Behind Counter-Strike Surfing](202611/2026-11-27-the-math-behind-counter-strike-surfing.md)
   - 文章解释 CS surf 的重力、空中横移加速与斜面物理，追溯 Quake 的 strafe jump bug，并介绍作者用束搜索训练 surf bot，以 19.47 秒接近世界纪录。
   - Tags: #read
@@ -39,12 +43,9 @@
   - 文章称AI代理14天造出Soksolv，在两大基准上解出最多且最快，含24个世界首次；技术靠推搜索、双向搜索、FESS、多车道等组合，方法论为代理爬山实验，但需人类强引导。
   - Tags: #read #agent #deepdive
 
-- (2026-11-13) [AI 的知识诅咒与多 Agent 协作 | 虹线](202611/2026-11-13-ai-%E7%9A%84%E7%9F%A5%E8%AF%86%E8%AF%85%E5%92%92%E4%B8%8E%E5%A4%9A-agent-%E5%8D%8F%E4%BD%9C-%E8%99%B9%E7%BA%BF.md)
-  - 文章区分收敛与发散任务：收敛任务单 Agent 更优；发散任务中，多 Agent 靠上下文隔离、独立记忆与各自目标制造持续分歧，逼出意外答案，并认为模仿人类组织是通往 AGI 的务实路径。
-  - Tags: #read #agent
-
 ## Monthly Archive
 
+- [2026-12](202612/monthly-index.md) (1 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)
