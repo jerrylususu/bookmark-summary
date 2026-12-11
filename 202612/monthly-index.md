@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-11) [Software factories should have a low output volume](2026-12-11-software-factories-should-have-a-low-output-volume.md)
+  - 文章认为，软件工厂不应追求海量代码，而应产出少量、精准、高质量的代码变更；AI的价值是更谨慎地写出正确代码，真正瓶颈是品味、设计与工程判断，而非代码产量。
+  - Tags: #read
+
 - (2026-12-11) [我将靠这个小便池设计冲击诺贝尔奖](2026-12-11-%E6%88%91%E5%B0%86%E9%9D%A0%E8%BF%99%E4%B8%AA%E5%B0%8F%E4%BE%BF%E6%B1%A0%E8%AE%BE%E8%AE%A1%E5%86%B2%E5%87%BB%E8%AF%BA%E8%B4%9D%E5%B0%94%E5%A5%96.md)
   - 文章指原“不飞溅小便池”受全局镜像对称限制，中央必现高入射角或尖点；作者用局部对称破坏和统一实解析曲面改进，将高入射区藏入射流阴影，仿真称飞溅大降且可制造，但效果仍需实验与同行评审验证。
   - Tags: #read

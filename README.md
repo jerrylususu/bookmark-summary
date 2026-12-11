@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-11) [Software factories should have a low output volume](202612/2026-12-11-software-factories-should-have-a-low-output-volume.md)
+  - 文章认为，软件工厂不应追求海量代码，而应产出少量、精准、高质量的代码变更；AI的价值是更谨慎地写出正确代码，真正瓶颈是品味、设计与工程判断，而非代码产量。
+  - Tags: #read
+
 - (2026-12-11) [我将靠这个小便池设计冲击诺贝尔奖](202612/2026-12-11-%E6%88%91%E5%B0%86%E9%9D%A0%E8%BF%99%E4%B8%AA%E5%B0%8F%E4%BE%BF%E6%B1%A0%E8%AE%BE%E8%AE%A1%E5%86%B2%E5%87%BB%E8%AF%BA%E8%B4%9D%E5%B0%94%E5%A5%96.md)
   - 文章指原“不飞溅小便池”受全局镜像对称限制，中央必现高入射角或尖点；作者用局部对称破坏和统一实解析曲面改进，将高入射区藏入射流阴影，仿真称飞溅大降且可制造，但效果仍需实验与同行评审验证。
   - Tags: #read
@@ -39,13 +43,9 @@
   - 文章介绍“外部沙箱”：代理留在主机，命令和文件操作转入独立Linux沙箱，仅见挂载目录、默认断网，经白名单代理联网并可替换凭证；给出三种原型和Claude Code、Codex、Pi接入，强调尚属实验。
   - Tags: #read #agent
 
-- (2026-11-17) [直播观察（二）：怎么把真人的注意力做成大生意](202611/2026-11-17-%E7%9B%B4%E6%92%AD%E8%A7%82%E5%AF%9F%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E6%80%8E%E4%B9%88%E6%8A%8A%E7%9C%9F%E4%BA%BA%E7%9A%84%E6%B3%A8%E6%84%8F%E5%8A%9B%E5%81%9A%E6%88%90%E5%A4%A7%E7%94%9F%E6%84%8F.md)
-  - 未获取到文章正文：解析  失败，返回数据为空，无法总结；请提供正文或可访问链接。
-  - Tags: #read
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (4 entries)
+- [2026-12](202612/monthly-index.md) (5 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)
