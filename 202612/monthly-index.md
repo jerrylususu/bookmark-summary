@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-12) [为什么复杂场景最终还是会长出多个常驻 Agent](2026-12-12-%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%8D%E6%9D%82%E5%9C%BA%E6%99%AF%E6%9C%80%E7%BB%88%E8%BF%98%E6%98%AF%E4%BC%9A%E9%95%BF%E5%87%BA%E5%A4%9A%E4%B8%AA%E5%B8%B8%E9%A9%BB-agent.md)
+  - 文章认为，真实复杂场景规模化后，单一入口+临时Session+共享Skills有结构瓶颈，会自底向上长出多个常驻Agent；应常驻关键位、Subagent承接波动任务，避免机械套组织图或硬造单一总控。
+  - Tags: #read #agent
+
 - (2026-12-11) [Software factories should have a low output volume](2026-12-11-software-factories-should-have-a-low-output-volume.md)
   - 文章认为，软件工厂不应追求海量代码，而应产出少量、精准、高质量的代码变更；AI的价值是更谨慎地写出正确代码，真正瓶颈是品味、设计与工程判断，而非代码产量。
   - Tags: #read
