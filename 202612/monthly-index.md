@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-14) [Bullying works](2026-12-14-bullying-works.md)
+  - 作者用 systemd slices 给 Chrome 和 VS Code 设置内存硬上限与 swap 上限，并限制 CPU，一旦超限就由 OOM killer 清理；这样可避免团本时 swap thrash 拖垮整机、被迫硬关机，通过 .desktop 包装脚本启动应用即可生效。
+  - Tags: #read #tips
+
 - (2026-12-14) [我在杭州吃过的 32 家最好吃的店 - Tw93](2026-12-14-%E6%88%91%E5%9C%A8%E6%9D%AD%E5%B7%9E%E5%90%83%E8%BF%87%E7%9A%84-32-%E5%AE%B6%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E5%BA%97---tw93.md)
   - 作者在杭州生活约11年，整理32家私人美食清单，按品类和用餐场景推荐，附人均、招牌菜与提醒；非权威榜，主观实用，宜按预算和场景筛选。
   - Tags: #read

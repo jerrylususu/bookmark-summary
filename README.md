@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-14) [Bullying works](202612/2026-12-14-bullying-works.md)
+  - 作者用 systemd slices 给 Chrome 和 VS Code 设置内存硬上限与 swap 上限，并限制 CPU，一旦超限就由 OOM killer 清理；这样可避免团本时 swap thrash 拖垮整机、被迫硬关机，通过 .desktop 包装脚本启动应用即可生效。
+  - Tags: #read #tips
+
 - (2026-12-14) [我在杭州吃过的 32 家最好吃的店 - Tw93](202612/2026-12-14-%E6%88%91%E5%9C%A8%E6%9D%AD%E5%B7%9E%E5%90%83%E8%BF%87%E7%9A%84-32-%E5%AE%B6%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E5%BA%97---tw93.md)
   - 作者在杭州生活约11年，整理32家私人美食清单，按品类和用餐场景推荐，附人均、招牌菜与提醒；非权威榜，主观实用，宜按预算和场景筛选。
   - Tags: #read
@@ -39,13 +43,9 @@
   - 信息不足、目标不清时，主动“乱试”比谨慎等待更有效：多尝试、细看反馈、无情放弃无效方案；产品、工程、组织问题皆适用，内心不适是正常信号。
   - Tags: #read
 
-- (2026-11-18) [Java4Shell: Write once, RCE everywhere](202611/2026-11-18-java4shell-write-once%2C-rce-everywhere.md)
-  - 文章披露 Java4Shell：HotSpot x86-64 Base64 intrinsic 因 padding 掩码错误造成固定字节堆越界写，可升级为堆泄漏、任意写和 RCE；影响多版本 JDK，但利用依赖堆布局、时序和定制链，建议升级或禁用该 intrinsic。
-  - Tags: #read #security
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (7 entries)
+- [2026-12](202612/monthly-index.md) (8 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)
