@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-14) [AI cyberattacks will be good for software engineers](2026-12-14-ai-cyberattacks-will-be-good-for-software-engineers.md)
+  - AI让攻击成本暴跌，凑合维护的系统终将被攻破；致命的不是漏洞本身，而是缺乏懂系统的团队做灾难恢复。顾问与AI agent都替代不了，企业被迫常备工程团队，合格软件工程师需求将成倍增长。
+  - Tags: #read
+
 - (2026-12-14) [Bullying works](2026-12-14-bullying-works.md)
   - 作者用 systemd slices 给 Chrome 和 VS Code 设置内存硬上限与 swap 上限，并限制 CPU，一旦超限就由 OOM killer 清理；这样可避免团本时 swap thrash 拖垮整机、被迫硬关机，通过 .desktop 包装脚本启动应用即可生效。
   - Tags: #read #tips
