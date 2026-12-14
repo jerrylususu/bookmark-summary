@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-14) [我在杭州吃过的 32 家最好吃的店 - Tw93](202612/2026-12-14-%E6%88%91%E5%9C%A8%E6%9D%AD%E5%B7%9E%E5%90%83%E8%BF%87%E7%9A%84-32-%E5%AE%B6%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E5%BA%97---tw93.md)
+  - 作者在杭州生活约11年，整理32家私人美食清单，按品类和用餐场景推荐，附人均、招牌菜与提醒；非权威榜，主观实用，宜按预算和场景筛选。
+  - Tags: #read
+
 - (2026-12-12) [为什么复杂场景最终还是会长出多个常驻 Agent](202612/2026-12-12-%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%8D%E6%9D%82%E5%9C%BA%E6%99%AF%E6%9C%80%E7%BB%88%E8%BF%98%E6%98%AF%E4%BC%9A%E9%95%BF%E5%87%BA%E5%A4%9A%E4%B8%AA%E5%B8%B8%E9%A9%BB-agent.md)
   - 文章认为，真实复杂场景规模化后，单一入口+临时Session+共享Skills有结构瓶颈，会自底向上长出多个常驻Agent；应常驻关键位、Subagent承接波动任务，避免机械套组织图或硬造单一总控。
   - Tags: #read #agent
@@ -39,13 +43,9 @@
   - 文章披露 Java4Shell：HotSpot x86-64 Base64 intrinsic 因 padding 掩码错误造成固定字节堆越界写，可升级为堆泄漏、任意写和 RCE；影响多版本 JDK，但利用依赖堆布局、时序和定制链，建议升级或禁用该 intrinsic。
   - Tags: #read #security
 
-- (2026-11-18) [Running the full server-side Datasette Python app in the browser with service workers and Pyodide](202611/2026-11-18-running-the-full-server-side-datasette-python-app-in-the-browser-with-service-workers-and-pyodide.md)
-  - 文章讲 Datasette Lite 用 Service Worker 重写，可在浏览器运行完整 Datasette，支持指定版本、插件和 SQLite，便于演示和复现 bug，并展望 Python 应用的 WebAssembly 预览。
-  - Tags: #read
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (6 entries)
+- [2026-12](202612/monthly-index.md) (7 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)
