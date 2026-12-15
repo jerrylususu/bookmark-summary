@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-15) [Recalculating How We Use WebAssembly](202612/2026-12-15-recalculating-how-we-use-webassembly.md)
+  - 文章主张重新评估WebAssembly：真正价值是可移植性与隔离；AI降低采用摩擦并放大不可信代码沙箱需求。WASM补位轻量、可移植、不可信计算，而非取代容器，安全仍依赖运行时与纵深防御。
+  - Tags: #read
+
 - (2026-12-14) [AI cyberattacks will be good for software engineers](202612/2026-12-14-ai-cyberattacks-will-be-good-for-software-engineers.md)
   - AI让攻击成本暴跌，凑合维护的系统终将被攻破；致命的不是漏洞本身，而是缺乏懂系统的团队做灾难恢复。顾问与AI agent都替代不了，企业被迫常备工程团队，合格软件工程师需求将成倍增长。
   - Tags: #read
@@ -39,13 +43,9 @@
   - 作者用 Chisel 在 FPGA 上追求 1:1 实现 NES，AI 助力通过测试却综合爆资源；重构化解 Block RAM、APU、PPU 瓶颈，并尝试 Verilator 软件模拟。最终反思：AI 擅长纯逻辑，但硬件设计须迁就原语，软硬件路径终会分道扬镳。
   - Tags: #read
 
-- (2026-11-27) [The Math Behind Counter-Strike Surfing](202611/2026-11-27-the-math-behind-counter-strike-surfing.md)
-  - 文章解释 CS surf 的重力、空中横移加速与斜面物理，追溯 Quake 的 strafe jump bug，并介绍作者用束搜索训练 surf bot，以 19.47 秒接近世界纪录。
-  - Tags: #read
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (9 entries)
+- [2026-12](202612/monthly-index.md) (10 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)

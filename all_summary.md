@@ -1,5 +1,9 @@
 # All Bookmarks Summary
 
+- (2026-12-15) [Recalculating How We Use WebAssembly](202612/2026-12-15-recalculating-how-we-use-webassembly.md)
+  - Tags: #read
+  - Summary: 文章主张重新评估WebAssembly：真正价值是可移植性与隔离；AI降低采用摩擦并放大不可信代码沙箱需求。WASM补位轻量、可移植、不可信计算，而非取代容器，安全仍依赖运行时与纵深防御。
+
 - (2026-12-14) [AI cyberattacks will be good for software engineers](202612/2026-12-14-ai-cyberattacks-will-be-good-for-software-engineers.md)
   - Tags: #read
   - Summary: AI让攻击成本暴跌，凑合维护的系统终将被攻破；致命的不是漏洞本身，而是缺乏懂系统的团队做灾难恢复。顾问与AI agent都替代不了，企业被迫常备工程团队，合格软件工程师需求将成倍增长。
