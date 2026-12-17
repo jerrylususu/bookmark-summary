@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-17) [Variable Tab Widths in Pure CSS](202612/2026-12-17-variable-tab-widths-in-pure-css.md)
+  - 文章介绍如何纯CSS让访客自调代码Tab宽度：用:checked选择器配合CSS变量实现radio和select方案，range滑块则借用滚动驱动动画。前两者需穷举取值，后者依赖前沿特性，精度与兼容性欠佳。
+  - Tags: #read #hack
+
 - (2026-12-17) [The jalopy developer](202612/2026-12-17-the-jalopy-developer.md)
   - 文章以修旧车类比软件开发：开发者与系统的亲密不止于懂底层，而在理解、负责、验证与协作，并借构建物学习说服；底层深度有价值但非唯一，工具会变，亲密形态也会变。
   - Tags: #read
@@ -39,13 +43,9 @@
   - 文章讲述学生团队在人力有限、成员更替下重构福uu，强调技术选型和产品决策应服从可维护、可交接：选型看团队结构，迁移看数据性质，产品看真实场景，AI审慎，并记录决策过程让后来者接得住。
   - Tags: #read
 
-- (2026-12-07) [LLM UI Smells](202612/2026-12-07-llm-ui-smells.md)
-  - 文章借电影“有动机的镜头运动”批评AI生成UI的装饰性噪音，分析其成因，列举八类坏味道，主张每个视觉元素都应服务用户任务，删除纯炫技设计。
-  - Tags: #guide
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (11 entries)
+- [2026-12](202612/monthly-index.md) (12 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)

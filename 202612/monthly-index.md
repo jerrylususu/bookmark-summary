@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-17) [Variable Tab Widths in Pure CSS](2026-12-17-variable-tab-widths-in-pure-css.md)
+  - 文章介绍如何纯CSS让访客自调代码Tab宽度：用:checked选择器配合CSS变量实现radio和select方案，range滑块则借用滚动驱动动画。前两者需穷举取值，后者依赖前沿特性，精度与兼容性欠佳。
+  - Tags: #read #hack
+
 - (2026-12-17) [The jalopy developer](2026-12-17-the-jalopy-developer.md)
   - 文章以修旧车类比软件开发：开发者与系统的亲密不止于懂底层，而在理解、负责、验证与协作，并借构建物学习说服；底层深度有价值但非唯一，工具会变，亲密形态也会变。
   - Tags: #read
