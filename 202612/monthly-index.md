@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-17) [The jalopy developer](2026-12-17-the-jalopy-developer.md)
+  - 文章以修旧车类比软件开发：开发者与系统的亲密不止于懂底层，而在理解、负责、验证与协作，并借构建物学习说服；底层深度有价值但非唯一，工具会变，亲密形态也会变。
+  - Tags: #read
+
 - (2026-12-15) [Recalculating How We Use WebAssembly](2026-12-15-recalculating-how-we-use-webassembly.md)
   - 文章主张重新评估WebAssembly：真正价值是可移植性与隔离；AI降低采用摩擦并放大不可信代码沙箱需求。WASM补位轻量、可移植、不可信计算，而非取代容器，安全仍依赖运行时与纵深防御。
   - Tags: #read
