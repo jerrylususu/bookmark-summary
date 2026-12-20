@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-20) [Two Years of FIRE - what's worked, what hasn't](202612/2026-12-20-two-years-of-fire---what%27s-worked%2C-what-hasn%27t.md)
+  - 链接抓取超时，无法获取正文；建议粘贴正文、换可访问链接或提供标题作者，仅凭标题可作不确定推测。
+  - Tags: #read
+
 - (2026-12-17) [Variable Tab Widths in Pure CSS](202612/2026-12-17-variable-tab-widths-in-pure-css.md)
   - 文章介绍如何纯CSS让访客自调代码Tab宽度：用:checked选择器配合CSS变量实现radio和select方案，range滑块则借用滚动驱动动画。前两者需穷举取值，后者依赖前沿特性，精度与兼容性欠佳。
   - Tags: #read #hack
@@ -39,13 +43,9 @@
   - 文章指原“不飞溅小便池”受全局镜像对称限制，中央必现高入射角或尖点；作者用局部对称破坏和统一实解析曲面改进，将高入射区藏入射流阴影，仿真称飞溅大降且可制造，但效果仍需实验与同行评审验证。
   - Tags: #read
 
-- (2026-12-10) [一支学生团队是如何进行技术选型与产品设计的？ —— 福 uu 重构历程回顾 - 宝硕博客](202612/2026-12-10-%E4%B8%80%E6%94%AF%E5%AD%A6%E7%94%9F%E5%9B%A2%E9%98%9F%E6%98%AF%E5%A6%82%E4%BD%95%E8%BF%9B%E8%A1%8C%E6%8A%80%E6%9C%AF%E9%80%89%E5%9E%8B%E4%B8%8E%E4%BA%A7%E5%93%81%E8%AE%BE%E8%AE%A1%E7%9A%84%EF%BC%9F-%E2%80%94%E2%80%94-%E7%A6%8F-uu-%E9%87%8D%E6%9E%84%E5%8E%86%E7%A8%8B%E5%9B%9E%E9%A1%BE---%E5%AE%9D%E7%A1%95%E5%8D%9A%E5%AE%A2.md)
-  - 文章讲述学生团队在人力有限、成员更替下重构福uu，强调技术选型和产品决策应服从可维护、可交接：选型看团队结构，迁移看数据性质，产品看真实场景，AI审慎，并记录决策过程让后来者接得住。
-  - Tags: #read
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (12 entries)
+- [2026-12](202612/monthly-index.md) (13 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)

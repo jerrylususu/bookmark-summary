@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-20) [Two Years of FIRE - what's worked, what hasn't](2026-12-20-two-years-of-fire---what%27s-worked%2C-what-hasn%27t.md)
+  - 链接抓取超时，无法获取正文；建议粘贴正文、换可访问链接或提供标题作者，仅凭标题可作不确定推测。
+  - Tags: #read
+
 - (2026-12-17) [Variable Tab Widths in Pure CSS](2026-12-17-variable-tab-widths-in-pure-css.md)
   - 文章介绍如何纯CSS让访客自调代码Tab宽度：用:checked选择器配合CSS变量实现radio和select方案，range滑块则借用滚动驱动动画。前两者需穷举取值，后者依赖前沿特性，精度与兼容性欠佳。
   - Tags: #read #hack
