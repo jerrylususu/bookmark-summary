@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-21) [Evolving a Coding Font for Astigmatism](202612/2026-12-21-evolving-a-coding-font-for-astigmatism.md)
+  - 作者因垂直散光定制编程字体Astigmo：把视觉模糊建模为评分，用神经网络代理读者、梯度下降生成笔划、外层进化搜索，人只在审美关键处介入。结果个人化，并非通用字体。
+  - Tags: #read #agent
+
 - (2026-12-21) [Running an LLM on the Apollo Guidance Computer](202612/2026-12-21-running-an-llm-on-the-apollo-guidance-computer.md)
   - 作者训练81K参数的小型LLM，压缩后运行在阿波罗制导计算机上，通过浏览器模拟对话。生成慢至14秒/token，但确为真LLM，切题率33%优于ELIZA的8%，展现了现代AI与1969年硬件的奇妙碰撞。
   - Tags: #read
@@ -39,13 +43,9 @@
   - 作者用 systemd slices 给 Chrome 和 VS Code 设置内存硬上限与 swap 上限，并限制 CPU，一旦超限就由 OOM killer 清理；这样可避免团本时 swap thrash 拖垮整机、被迫硬关机，通过 .desktop 包装脚本启动应用即可生效。
   - Tags: #read #tips
 
-- (2026-12-14) [我在杭州吃过的 32 家最好吃的店 - Tw93](202612/2026-12-14-%E6%88%91%E5%9C%A8%E6%9D%AD%E5%B7%9E%E5%90%83%E8%BF%87%E7%9A%84-32-%E5%AE%B6%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E5%BA%97---tw93.md)
-  - 作者在杭州生活约11年，整理32家私人美食清单，按品类和用餐场景推荐，附人均、招牌菜与提醒；非权威榜，主观实用，宜按预算和场景筛选。
-  - Tags: #read
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (16 entries)
+- [2026-12](202612/monthly-index.md) (17 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)

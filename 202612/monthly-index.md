@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-21) [Evolving a Coding Font for Astigmatism](2026-12-21-evolving-a-coding-font-for-astigmatism.md)
+  - 作者因垂直散光定制编程字体Astigmo：把视觉模糊建模为评分，用神经网络代理读者、梯度下降生成笔划、外层进化搜索，人只在审美关键处介入。结果个人化，并非通用字体。
+  - Tags: #read #agent
+
 - (2026-12-21) [Running an LLM on the Apollo Guidance Computer](2026-12-21-running-an-llm-on-the-apollo-guidance-computer.md)
   - 作者训练81K参数的小型LLM，压缩后运行在阿波罗制导计算机上，通过浏览器模拟对话。生成慢至14秒/token，但确为真LLM，切题率33%优于ELIZA的8%，展现了现代AI与1969年硬件的奇妙碰撞。
   - Tags: #read
