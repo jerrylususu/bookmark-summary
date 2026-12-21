@@ -1,5 +1,9 @@
 # All Bookmarks Summary
 
+- (2026-12-21) [Introducing global rate limiting](202612/2026-12-21-introducing-global-rate-limiting.md)
+  - Tags: #read
+  - Summary: Cloudflare推出全局速率限制，跨数据中心汇总计数统一执行，避免多节点限速被绕过；采用本地计数、后台异步同步和全局计数器发现，并保留本地回退。现处早期访问，仍需解决高基数、传播延迟与大规模复制。
+
 - (2026-12-20) [Two Years of FIRE - what's worked, what hasn't](202612/2026-12-20-two-years-of-fire---what%27s-worked%2C-what-hasn%27t.md)
   - Tags: #read
   - Summary: 链接抓取超时，无法获取正文；建议粘贴正文、换可访问链接或提供标题作者，仅凭标题可作不确定推测。
