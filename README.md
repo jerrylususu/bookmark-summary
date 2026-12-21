@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-21) [Nano Banana 3 can reliably generate images that are not “AI Slop”](202612/2026-12-21-nano-banana-3-can-reliably-generate-images-that-are-not-%E2%80%9Cai-slop%E2%80%9D.md)
+  - 博主实测Google Nano Banana 3，发现复杂提示词遵循、光照与文字渲染有进步；关键是用noslop“AI味清单”加High Thinking约束，把避免AI Slop变成可执行、可验证的规则。
+  - Tags: #read
+
 - (2026-12-21) [Introducing global rate limiting](202612/2026-12-21-introducing-global-rate-limiting.md)
   - Cloudflare推出全局速率限制，跨数据中心汇总计数统一执行，避免多节点限速被绕过；采用本地计数、后台异步同步和全局计数器发现，并保留本地回退。现处早期访问，仍需解决高基数、传播延迟与大规模复制。
   - Tags: #read
@@ -39,13 +43,9 @@
   - 文章认为，真实复杂场景规模化后，单一入口+临时Session+共享Skills有结构瓶颈，会自底向上长出多个常驻Agent；应常驻关键位、Subagent承接波动任务，避免机械套组织图或硬造单一总控。
   - Tags: #read #agent
 
-- (2026-12-11) [Software factories should have a low output volume](202612/2026-12-11-software-factories-should-have-a-low-output-volume.md)
-  - 文章认为，软件工厂不应追求海量代码，而应产出少量、精准、高质量的代码变更；AI的价值是更谨慎地写出正确代码，真正瓶颈是品味、设计与工程判断，而非代码产量。
-  - Tags: #read
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (14 entries)
+- [2026-12](202612/monthly-index.md) (15 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)
