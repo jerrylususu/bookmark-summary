@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-28) [Blood: a stupidly fast language for building anything](202612/2026-12-28-blood-a-stupidly-fast-language-for-building-anything.md)
+  - Blood官网导览展示其愿景：兼具系统级性能、内存安全、无GC、显式效果、编译期验证、跨平台UI和结构化并发等，减少样板代码；但当前为早期pre-alpha，不适合生产。
+  - Tags: #tools
+
 - (2026-12-28) [Endings and Beginnings](202612/2026-12-28-endings-and-beginnings.md)
   - 作者从“模型到顶”转为“行业根本变化”：agent 让瓶颈从人转向系统效率，人类主导的开发方式正在结束。代价是看代码过时、社区治理冲突与存在性焦虑；机会是更雄心勃勃的开源软件。他主张承认现实、付诸行动、让社会参与决定，未来仍取决于我们。
   - Tags: #read
@@ -39,13 +43,9 @@
   - 文章介绍如何纯CSS让访客自调代码Tab宽度：用:checked选择器配合CSS变量实现radio和select方案，range滑块则借用滚动驱动动画。前两者需穷举取值，后者依赖前沿特性，精度与兼容性欠佳。
   - Tags: #read #hack
 
-- (2026-12-17) [The jalopy developer](202612/2026-12-17-the-jalopy-developer.md)
-  - 文章以修旧车类比软件开发：开发者与系统的亲密不止于懂底层，而在理解、负责、验证与协作，并借构建物学习说服；底层深度有价值但非唯一，工具会变，亲密形态也会变。
-  - Tags: #read
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (20 entries)
+- [2026-12](202612/monthly-index.md) (21 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)

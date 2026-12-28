@@ -13868,5 +13868,14 @@
     "tags": [
       "read"
     ]
+  },
+  {
+    "month": "202612",
+    "title": "Blood: a stupidly fast language for building anything",
+    "url": "https://blood-lang.org/",
+    "timestamp": 1798472931,
+    "tags": [
+      "tools"
+    ]
   }
 ]

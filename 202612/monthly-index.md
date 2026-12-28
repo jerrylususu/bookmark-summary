@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-28) [Blood: a stupidly fast language for building anything](2026-12-28-blood-a-stupidly-fast-language-for-building-anything.md)
+  - Blood官网导览展示其愿景：兼具系统级性能、内存安全、无GC、显式效果、编译期验证、跨平台UI和结构化并发等，减少样板代码；但当前为早期pre-alpha，不适合生产。
+  - Tags: #tools
+
 - (2026-12-28) [Endings and Beginnings](2026-12-28-endings-and-beginnings.md)
   - 作者从“模型到顶”转为“行业根本变化”：agent 让瓶颈从人转向系统效率，人类主导的开发方式正在结束。代价是看代码过时、社区治理冲突与存在性焦虑；机会是更雄心勃勃的开源软件。他主张承认现实、付诸行动、让社会参与决定，未来仍取决于我们。
   - Tags: #read
