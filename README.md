@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2026-12-28) [Endings and Beginnings](202612/2026-12-28-endings-and-beginnings.md)
+  - 作者从“模型到顶”转为“行业根本变化”：agent 让瓶颈从人转向系统效率，人类主导的开发方式正在结束。代价是看代码过时、社区治理冲突与存在性焦虑；机会是更雄心勃勃的开源软件。他主张承认现实、付诸行动、让社会参与决定，未来仍取决于我们。
+  - Tags: #read
+
 - (2026-12-28) ["Goodbye, World!" A funeral for coding](202612/2026-12-28-goodbye%2C-world%21-a-funeral-for-coding.md)
   - 文章借虚构的“编程葬礼”，哀悼程序员职业身份与未来想象的消逝；并非宣告编程死亡，而是承认项目、社区与旧信念的终结，并以仪式让共同体告别和重新聚合。
   - Tags: #read
@@ -39,13 +43,9 @@
   - 文章以修旧车类比软件开发：开发者与系统的亲密不止于懂底层，而在理解、负责、验证与协作，并借构建物学习说服；底层深度有价值但非唯一，工具会变，亲密形态也会变。
   - Tags: #read
 
-- (2026-12-15) [Recalculating How We Use WebAssembly](202612/2026-12-15-recalculating-how-we-use-webassembly.md)
-  - 文章主张重新评估WebAssembly：真正价值是可移植性与隔离；AI降低采用摩擦并放大不可信代码沙箱需求。WASM补位轻量、可移植、不可信计算，而非取代容器，安全仍依赖运行时与纵深防御。
-  - Tags: #read
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (19 entries)
+- [2026-12](202612/monthly-index.md) (20 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
 - [2026-09](202609/monthly-index.md) (18 entries)

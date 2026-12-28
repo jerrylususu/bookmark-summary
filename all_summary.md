@@ -1,5 +1,9 @@
 # All Bookmarks Summary
 
+- (2026-12-28) [Endings and Beginnings](202612/2026-12-28-endings-and-beginnings.md)
+  - Tags: #read
+  - Summary: 作者从“模型到顶”转为“行业根本变化”：agent 让瓶颈从人转向系统效率，人类主导的开发方式正在结束。代价是看代码过时、社区治理冲突与存在性焦虑；机会是更雄心勃勃的开源软件。他主张承认现实、付诸行动、让社会参与决定，未来仍取决于我们。
+
 - (2026-12-28) ["Goodbye, World!" A funeral for coding](202612/2026-12-28-goodbye%2C-world%21-a-funeral-for-coding.md)
   - Tags: #read
   - Summary: 文章借虚构的“编程葬礼”，哀悼程序员职业身份与未来想象的消逝；并非宣告编程死亡，而是承认项目、社区与旧信念的终结，并以仪式让共同体告别和重新聚合。
