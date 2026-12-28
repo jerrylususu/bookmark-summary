@@ -1,5 +1,9 @@
 # 2026-12 Monthly Index
 
+- (2026-12-28) ["Goodbye, World!" A funeral for coding](2026-12-28-goodbye%2C-world%21-a-funeral-for-coding.md)
+  - 文章借虚构的“编程葬礼”，哀悼程序员职业身份与未来想象的消逝；并非宣告编程死亡，而是承认项目、社区与旧信念的终结，并以仪式让共同体告别和重新聚合。
+  - Tags: #read
+
 - (2026-12-24) [CERNET 国际学术资源访问专用通道 技术架构分析 - Sunset 的重构博客](2026-12-24-cernet-%E5%9B%BD%E9%99%85%E5%AD%A6%E6%9C%AF%E8%B5%84%E6%BA%90%E8%AE%BF%E9%97%AE%E4%B8%93%E7%94%A8%E9%80%9A%E9%81%93-%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84%E5%88%86%E6%9E%90---sunset-%E7%9A%84%E9%87%8D%E6%9E%84%E5%8D%9A%E5%AE%A2.md)
   - 文章通过DNS、TLS、路由与断流测试推断：CERNET“国际学术资源访问专用通道”是叠加主干网的白名单透明代理，利用路由劫持、自签证书TLS中间人、源IP回程牵引和内容过滤，实现集中管控的学术资源访问。
   - Tags: #read
