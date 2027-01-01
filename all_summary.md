@@ -1,5 +1,9 @@
 # All Bookmarks Summary
 
+- (2027-01-01) [String operations are evil](202701/2027-01-01-string-operations-are-evil.md)
+  - Tags: #read
+  - Summary: 文章指出，把字符串当系统通用接口、靠拆分拼接匹配操作，会让数据被误解释为指令，引发注入和路径等漏洞。作者主张边界处编解码，内部用结构化类型，字符串仅用于人读和渲染。
+
 - (2026-12-28) [Blood: a stupidly fast language for building anything](202612/2026-12-28-blood-a-stupidly-fast-language-for-building-anything.md)
   - Tags: #tools
   - Summary: Blood官网导览展示其愿景：兼具系统级性能、内存安全、无GC、显式效果、编译期验证、跨平台UI和结构化并发等，减少样板代码；但当前为早期pre-alpha，不适合生产。

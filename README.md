@@ -3,6 +3,10 @@
 
 ## Latest 10 Summaries
 
+- (2027-01-01) [String operations are evil](202701/2027-01-01-string-operations-are-evil.md)
+  - 文章指出，把字符串当系统通用接口、靠拆分拼接匹配操作，会让数据被误解释为指令，引发注入和路径等漏洞。作者主张边界处编解码，内部用结构化类型，字符串仅用于人读和渲染。
+  - Tags: #read
+
 - (2026-12-28) [Blood: a stupidly fast language for building anything](202612/2026-12-28-blood-a-stupidly-fast-language-for-building-anything.md)
   - Blood官网导览展示其愿景：兼具系统级性能、内存安全、无GC、显式效果、编译期验证、跨平台UI和结构化并发等，减少样板代码；但当前为早期pre-alpha，不适合生产。
   - Tags: #tools
@@ -39,12 +43,9 @@
   - 链接抓取超时，无法获取正文；建议粘贴正文、换可访问链接或提供标题作者，仅凭标题可作不确定推测。
   - Tags: #read
 
-- (2026-12-17) [Variable Tab Widths in Pure CSS](202612/2026-12-17-variable-tab-widths-in-pure-css.md)
-  - 文章介绍如何纯CSS让访客自调代码Tab宽度：用:checked选择器配合CSS变量实现radio和select方案，range滑块则借用滚动驱动动画。前两者需穷举取值，后者依赖前沿特性，精度与兼容性欠佳。
-  - Tags: #read #hack
-
 ## Monthly Archive
 
+- [2027-01](202701/monthly-index.md) (1 entries)
 - [2026-12](202612/monthly-index.md) (21 entries)
 - [2026-11](202611/monthly-index.md) (11 entries)
 - [2026-10](202610/monthly-index.md) (11 entries)
